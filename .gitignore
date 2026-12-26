@@ -1,0 +1,9 @@
+whisper.cpp/
+__pycache__/
+*.py[cod]
+.venv/
+*.log
+output_64gb/download_packs.log
+*.gguf
+*.bin
+.DS_Store

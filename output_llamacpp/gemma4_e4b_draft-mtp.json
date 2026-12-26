@@ -1,0 +1,118 @@
+{
+  "model_name": "gemma4:e4b (draft-mtp)",
+  "path": "/var/snap/ollama/common/models/blobs/sha256-370c2879f17648d337b0ab4e208fdce348e24d1060064e93d7645daafd56d39c",
+  "params": "7.5B (E4B)",
+  "quant": "Q4_K_M + MTP",
+  "size_gb": 5.49,
+  "llama_bench": null,
+  "prompts": {
+    "short": {
+      "ttft_ms_avg": 467.27,
+      "first_response_ms_avg": 467.27,
+      "eval_tps_avg": 15.86,
+      "prompt_tps_avg": 34.42,
+      "total_sec_avg": 3.68,
+      "eval_count_avg": 52,
+      "runs": [
+        {
+          "ttft_ms": 470.92,
+          "first_response_ms": 470.92,
+          "total_sec": 3.6,
+          "prompt_eval_count": 16,
+          "prompt_eval_tps": 34.15,
+          "eval_count": 47,
+          "eval_tps": 14.72,
+          "draft_n": 69,
+          "draft_n_accepted": 24,
+          "thinking_len_char": 0,
+          "response_len_char": 309
+        },
+        {
+          "ttft_ms": 463.62,
+          "first_response_ms": 463.62,
+          "total_sec": 3.76,
+          "prompt_eval_count": 16,
+          "prompt_eval_tps": 34.7,
+          "eval_count": 57,
+          "eval_tps": 16.99,
+          "draft_n": 72,
+          "draft_n_accepted": 32,
+          "thinking_len_char": 0,
+          "response_len_char": 347
+        }
+      ]
+    },
+    "medium": {
+      "ttft_ms_avg": 613.45,
+      "first_response_ms_avg": 613.45,
+      "eval_tps_avg": 13.36,
+      "prompt_tps_avg": 46.42,
+      "total_sec_avg": 29.31,
+      "eval_count_avg": 384,
+      "runs": [
+        {
+          "ttft_ms": 608.26,
+          "first_response_ms": 608.26,
+          "total_sec": 28.55,
+          "prompt_eval_count": 28,
+          "prompt_eval_tps": 46.24,
+          "eval_count": 384,
+          "eval_tps": 13.71,
+          "draft_n": 592,
+          "draft_n_accepted": 185,
+          "thinking_len_char": 0,
+          "response_len_char": 2097
+        },
+        {
+          "ttft_ms": 618.65,
+          "first_response_ms": 618.65,
+          "total_sec": 30.07,
+          "prompt_eval_count": 28,
+          "prompt_eval_tps": 46.61,
+          "eval_count": 384,
+          "eval_tps": 13.0,
+          "draft_n": 606,
+          "draft_n_accepted": 179,
+          "thinking_len_char": 0,
+          "response_len_char": 2181
+        }
+      ]
+    },
+    "long": {
+      "ttft_ms_avg": 961.62,
+      "first_response_ms_avg": 961.62,
+      "eval_tps_avg": 15.94,
+      "prompt_tps_avg": 57.41,
+      "total_sec_avg": 49.12,
+      "eval_count_avg": 768,
+      "runs": [
+        {
+          "ttft_ms": 953.34,
+          "first_response_ms": 953.34,
+          "total_sec": 47.95,
+          "prompt_eval_count": 54,
+          "prompt_eval_tps": 57.68,
+          "eval_count": 768,
+          "eval_tps": 16.32,
+          "draft_n": 966,
+          "draft_n_accepted": 445,
+          "thinking_len_char": 0,
+          "response_len_char": 3744
+        },
+        {
+          "ttft_ms": 969.91,
+          "first_response_ms": 969.91,
+          "total_sec": 50.28,
+          "prompt_eval_count": 54,
+          "prompt_eval_tps": 57.15,
+          "eval_count": 768,
+          "eval_tps": 15.56,
+          "draft_n": 1011,
+          "draft_n_accepted": 429,
+          "thinking_len_char": 0,
+          "response_len_char": 3852
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "timestamp": 1788280507.684457,
+  "model": "qwen3.5:latest",
+  "hardware": {
+    "cpu": "AMD Ryzen 5 5600G with Radeon Graphics",
+    "ram": "14 GiB DDR4",
+    "quantization": "Q4_K_M",
+    "param_size": "9.7B"
+  },
+  "results": {
+    "short": {
+      "prompt_type": "Short Prompt (~15 tokens)",
+      "ttft_ms_avg": 64.8,
+      "eval_tps_avg": 23.19,
+      "prompt_tps_avg": 203.82,
+      "total_sec_avg": 1.7,
+      "tokens_generated_avg": 38
+    },
+    "medium": {
+      "prompt_type": "Medium Prompt (~60 tokens)",
+      "ttft_ms_avg": 248.1,
+      "eval_tps_avg": 23.16,
+      "prompt_tps_avg": 142.64,
+      "total_sec_avg": 20.47,
+      "tokens_generated_avg": 464.3
+    },
+    "long": {
+      "prompt_type": "Long Prompt (~120 tokens)",
+      "ttft_ms_avg": 380.3,
+      "eval_tps_avg": 23.16,
+      "prompt_tps_avg": 158.58,
+      "total_sec_avg": 33.62,
+      "tokens_generated_avg": 771.0
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "model_name": "qwen3.5:latest",
+  "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen35",
+    "families": [
+      "qwen35"
+    ],
+    "parameter_size": "9.7B",
+    "quantization_level": "Q4_K_M",
+    "context_length": 262144,
+    "embedding_length": 4096
+  },
+  "size_bytes": 6594474711,
+  "prompts": {
+    "short": {
+      "ttft_ms_avg": 500469.42,
+      "ttft_ms_min": 465707.01,
+      "ttft_ms_max": 562779.19,
+      "eval_tps_avg": 5.63,
+      "eval_tps_min": 5.59,
+      "eval_tps_max": 5.66,
+      "prompt_tps_avg": 42.65,
+      "total_sec_avg": 510.76,
+      "eval_count_avg": 1320.3,
+      "runs": [
+        {
+          "ttft_ms": 472922.0703970023,
+          "total_sec": 483.64423316800094,
+          "prompt_eval_count": 18,
+          "prompt_eval_duration_ms": 230.507,
+          "prompt_eval_tps": 78.08873483234782,
+          "eval_count": 1664,
+          "eval_duration_ms": 297858.309,
+          "eval_tps": 5.586548871463578,
+          "response_len_char": 326
+        },
+        {
+          "ttft_ms": 562779.1872950002,
+          "total_sec": 571.784800813999,
+          "prompt_eval_count": 18,
+          "prompt_eval_duration_ms": 724.839,
+          "prompt_eval_tps": 24.833100867916876,
+          "eval_count": 1190,
+          "eval_duration_ms": 210184.491,
+          "eval_tps": 5.661692707860163,
+          "response_len_char": 318
+        },
+        {
+          "ttft_ms": 465707.0127180014,
+          "total_sec": 476.85241723500076,
+          "prompt_eval_count": 18,
+          "prompt_eval_duration_ms": 718.839,
+          "prompt_eval_tps": 25.040377608894342,
+          "eval_count": 1107,
+          "eval_duration_ms": 196129.005,
+          "eval_tps": 5.644244205491177,
+          "response_len_char": 343
+        }
+      ]
+    },
+    "medium": {
+      "ttft_ms_avg": 756607.95,
+      "ttft_ms_min": 555296.98,
+      "ttft_ms_max": 903909.99,
+      "eval_tps_avg": 5.6,
+      "eval_tps_min": 5.58,
+      "eval_tps_max": 5.61,
+      "prompt_tps_avg": 60.66,
+      "total_sec_avg": 829.45,
+      "eval_count_avg": 1569.7,
+      "runs": [
+        {
+          "ttft_ms": 555296.976529,
+          "total_sec": 635.2046334449988,
+          "prompt_eval_count": 29,
+          "prompt_eval_duration_ms": 227.113,
+          "prompt_eval_tps": 127.68974034951763,
+          "eval_count": 1745,
+          "eval_duration_ms": 312850.474,
+          "eval_tps": 5.577744465875413,
+          "response_len_char": 2439
+        },
+        {
+          "ttft_ms": 903909.9929370022,
+          "total_sec": 968.6677841140008,
+          "prompt_eval_count": 29,
+          "prompt_eval_duration_ms": 1150.883,
+          "prompt_eval_tps": 25.198043589139814,
+          "eval_count": 1477,
+          "eval_duration_ms": 263266.409,
+          "eval_tps": 5.610286574767691,
+          "response_len_char": 1938
+        },
+        {
+          "ttft_ms": 810616.867282999,
+          "total_sec": 884.4881206259997,
+          "prompt_eval_count": 29,
+          "prompt_eval_duration_ms": 997.215,
+          "prompt_eval_tps": 29.080990558706,
+          "eval_count": 1487,
+          "eval_duration_ms": 264970.897,
+          "eval_tps": 5.611937072470265,
+          "response_len_char": 2237
+        }
+      ]
+    },
+    "long": {
+      "ttft_ms_avg": 443485.06,
+      "ttft_ms_min": 195046.18,
+      "ttft_ms_max": 939773.91,
+      "eval_tps_avg": 5.36,
+      "eval_tps_min": 5.33,
+      "eval_tps_max": 5.38,
+      "prompt_tps_avg": 243.41,
+      "total_sec_avg": 915.25,
+      "eval_count_avg": 3632.7,
+      "runs": [
+        {
+          "ttft_ms": 939773.9140619996,
+          "total_sec": 1433.8637696459991,
+          "prompt_eval_count": 56,
+          "prompt_eval_duration_ms": 227.096,
+          "prompt_eval_tps": 246.5917497446014,
+          "eval_count": 3865,
+          "eval_duration_ms": 724810.577,
+          "eval_tps": 5.332427702693417,
+          "response_len_char": 11307
+        },
+        {
+          "ttft_ms": 195046.18343000038,
+          "total_sec": 625.4539934839995,
+          "prompt_eval_count": 56,
+          "prompt_eval_duration_ms": 231.407,
+          "prompt_eval_tps": 241.9978652331174,
+          "eval_count": 3361,
+          "eval_duration_ms": 624670.852,
+          "eval_tps": 5.380433534299116,
+          "response_len_char": 9869
+        },
+        {
+          "ttft_ms": 195635.0872360017,
+          "total_sec": 686.4226212220019,
+          "prompt_eval_count": 56,
+          "prompt_eval_duration_ms": 231.747,
+          "prompt_eval_tps": 241.6428260128502,
+          "eval_count": 3672,
+          "eval_duration_ms": 685648.537,
+          "eval_tps": 5.35551350560236,
+          "response_len_char": 11769
+        }
+      ]
+    }
+  }
+}

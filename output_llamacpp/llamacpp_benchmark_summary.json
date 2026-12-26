@@ -1,0 +1,371 @@
+{
+  "benchmark_time": "2026-12-11 17:49:23",
+  "engine": "llama.cpp",
+  "llamacpp_commit": "4413a19",
+  "threads": 6,
+  "hardware": {
+    "cpu": "AMD Ryzen 5 5600G with Radeon Graphics",
+    "ram": "14 GiB DDR4",
+    "os": "Linux"
+  },
+  "models": {
+    "qwen2.5:1.5b": {
+      "params": "1.5B",
+      "quant": "Q4_K_M",
+      "size_gb": 0.99,
+      "llama_bench": {
+        "model_type": "qwen2 1.5B Q4_K - Medium",
+        "model_size_gb": 0.98,
+        "model_n_params": 1543714304,
+        "build_commit": "4413a19",
+        "cpu_info": "AMD Ryzen 5 5600G with Radeon Graphics",
+        "pp512_tps": 237.79,
+        "pp512_stddev": 0.81,
+        "tg128_tps": 28.59,
+        "tg128_stddev": 0.77
+      },
+      "prompts": {
+        "short": {
+          "ttft_ms_avg": 179.81,
+          "first_response_ms_avg": 179.81,
+          "eval_tps_avg": 29.18,
+          "prompt_tps_avg": 208.47,
+          "total_sec_avg": 1.36,
+          "eval_count_avg": 35.5
+        },
+        "medium": {
+          "ttft_ms_avg": 221.69,
+          "first_response_ms_avg": 221.69,
+          "eval_tps_avg": 28.34,
+          "prompt_tps_avg": 223.0,
+          "total_sec_avg": 13.74,
+          "eval_count_avg": 384
+        },
+        "long": {
+          "ttft_ms_avg": 369.91,
+          "first_response_ms_avg": 369.91,
+          "eval_tps_avg": 27.62,
+          "prompt_tps_avg": 210.41,
+          "total_sec_avg": 26.32,
+          "eval_count_avg": 718
+        }
+      }
+    },
+    "llama3.2:1b": {
+      "params": "1.2B",
+      "quant": "Q8_0",
+      "size_gb": 1.32,
+      "llama_bench": {
+        "model_type": "llama 1B Q8_0",
+        "model_size_gb": 1.31,
+        "model_n_params": 1235814432,
+        "build_commit": "4413a19",
+        "cpu_info": "AMD Ryzen 5 5600G with Radeon Graphics",
+        "pp512_tps": 246.09,
+        "pp512_stddev": 2.08,
+        "tg128_tps": 22.15,
+        "tg128_stddev": 0.57
+      },
+      "prompts": {
+        "short": {
+          "ttft_ms_avg": 198.61,
+          "first_response_ms_avg": 198.61,
+          "eval_tps_avg": 22.41,
+          "prompt_tps_avg": 218.39,
+          "total_sec_avg": 3.68,
+          "eval_count_avg": 79
+        },
+        "medium": {
+          "ttft_ms_avg": 230.53,
+          "first_response_ms_avg": 230.53,
+          "eval_tps_avg": 21.97,
+          "prompt_tps_avg": 242.31,
+          "total_sec_avg": 17.66,
+          "eval_count_avg": 384
+        },
+        "long": {
+          "ttft_ms_avg": 365.64,
+          "first_response_ms_avg": 365.64,
+          "eval_tps_avg": 21.59,
+          "prompt_tps_avg": 231.57,
+          "total_sec_avg": 35.89,
+          "eval_count_avg": 768
+        }
+      }
+    },
+    "gemma2:2b": {
+      "params": "2.6B",
+      "quant": "Q4_0",
+      "size_gb": 1.63,
+      "llama_bench": {
+        "model_type": "gemma2 2B Q4_0",
+        "model_size_gb": 1.62,
+        "model_n_params": 2614341888,
+        "build_commit": "4413a19",
+        "cpu_info": "AMD Ryzen 5 5600G with Radeon Graphics",
+        "pp512_tps": 142.95,
+        "pp512_stddev": 0.56,
+        "tg128_tps": 17.21,
+        "tg128_stddev": 0.0
+      },
+      "prompts": {
+        "short": {
+          "ttft_ms_avg": 206.19,
+          "first_response_ms_avg": 206.19,
+          "eval_tps_avg": 16.73,
+          "prompt_tps_avg": 79.5,
+          "total_sec_avg": 3.7,
+          "eval_count_avg": 59.5
+        },
+        "medium": {
+          "ttft_ms_avg": 283.31,
+          "first_response_ms_avg": 283.31,
+          "eval_tps_avg": 16.3,
+          "prompt_tps_avg": 105.69,
+          "total_sec_avg": 23.38,
+          "eval_count_avg": 377.5
+        },
+        "long": {
+          "ttft_ms_avg": 467.01,
+          "first_response_ms_avg": 467.01,
+          "eval_tps_avg": 16.02,
+          "prompt_tps_avg": 127.88,
+          "total_sec_avg": 48.34,
+          "eval_count_avg": 768
+        }
+      }
+    },
+    "llama3.2:3b": {
+      "params": "3.2B",
+      "quant": "Q4_K_M",
+      "size_gb": 2.02,
+      "llama_bench": {
+        "model_type": "llama 3B Q4_K - Medium",
+        "model_size_gb": 2.01,
+        "model_n_params": 3212749888,
+        "build_commit": "4413a19",
+        "cpu_info": "AMD Ryzen 5 5600G with Radeon Graphics",
+        "pp512_tps": 114.56,
+        "pp512_stddev": 0.24,
+        "tg128_tps": 14.55,
+        "tg128_stddev": 0.02
+      },
+      "prompts": {
+        "short": {
+          "ttft_ms_avg": 424.18,
+          "first_response_ms_avg": 424.18,
+          "eval_tps_avg": 14.4,
+          "prompt_tps_avg": 102.78,
+          "total_sec_avg": 6.19,
+          "eval_count_avg": 84
+        },
+        "medium": {
+          "ttft_ms_avg": 531.95,
+          "first_response_ms_avg": 531.95,
+          "eval_tps_avg": 13.97,
+          "prompt_tps_avg": 105.99,
+          "total_sec_avg": 27.77,
+          "eval_count_avg": 381.5
+        },
+        "long": {
+          "ttft_ms_avg": 792.56,
+          "first_response_ms_avg": 792.56,
+          "eval_tps_avg": 13.59,
+          "prompt_tps_avg": 108.88,
+          "total_sec_avg": 57.26,
+          "eval_count_avg": 768
+        }
+      }
+    },
+    "qwen3.5:4b": {
+      "params": "4.2B",
+      "quant": "Q4_K_M",
+      "size_gb": 2.74,
+      "llama_bench": {
+        "model_type": "qwen35 4B Q4_K - Medium",
+        "model_size_gb": 2.73,
+        "model_n_params": 4205751296,
+        "build_commit": "4413a19",
+        "cpu_info": "AMD Ryzen 5 5600G with Radeon Graphics",
+        "pp512_tps": 81.03,
+        "pp512_stddev": 0.44,
+        "tg128_tps": 9.37,
+        "tg128_stddev": 0.19
+      },
+      "prompts": {
+        "short": {
+          "ttft_ms_avg": 464.8,
+          "first_response_ms_avg": 464.8,
+          "eval_tps_avg": 9.39,
+          "prompt_tps_avg": 49.94,
+          "total_sec_avg": 7.23,
+          "eval_count_avg": 64.5
+        },
+        "medium": {
+          "ttft_ms_avg": 682.49,
+          "first_response_ms_avg": 682.49,
+          "eval_tps_avg": 9.36,
+          "prompt_tps_avg": 51.12,
+          "total_sec_avg": 41.59,
+          "eval_count_avg": 384
+        },
+        "long": {
+          "ttft_ms_avg": 984.61,
+          "first_response_ms_avg": 984.61,
+          "eval_tps_avg": 9.22,
+          "prompt_tps_avg": 64.37,
+          "total_sec_avg": 84.17,
+          "eval_count_avg": 768
+        }
+      }
+    },
+    "gemma2:9b": {
+      "params": "9.2B",
+      "quant": "Q4_0",
+      "size_gb": 5.44,
+      "llama_bench": {
+        "model_type": "gemma2 9B Q4_0",
+        "model_size_gb": 5.44,
+        "model_n_params": 9241705984,
+        "build_commit": "4413a19",
+        "cpu_info": "AMD Ryzen 5 5600G with Radeon Graphics",
+        "pp512_tps": 35.02,
+        "pp512_stddev": 0.21,
+        "tg128_tps": 5.32,
+        "tg128_stddev": 0.01
+      },
+      "prompts": {
+        "short": {
+          "ttft_ms_avg": 784.45,
+          "first_response_ms_avg": 784.45,
+          "eval_tps_avg": 5.32,
+          "prompt_tps_avg": 20.66,
+          "total_sec_avg": 8.48,
+          "eval_count_avg": 42
+        },
+        "medium": {
+          "ttft_ms_avg": 1126.62,
+          "first_response_ms_avg": 1126.62,
+          "eval_tps_avg": 5.17,
+          "prompt_tps_avg": 25.98,
+          "total_sec_avg": 67.97,
+          "eval_count_avg": 346
+        },
+        "long": {
+          "ttft_ms_avg": 1863.03,
+          "first_response_ms_avg": 1863.03,
+          "eval_tps_avg": 5.06,
+          "prompt_tps_avg": 31.48,
+          "total_sec_avg": 153.47,
+          "eval_count_avg": 768
+        }
+      }
+    },
+    "gemma4:e4b": {
+      "params": "7.5B (E4B)",
+      "quant": "Q4_K_M",
+      "size_gb": 5.49,
+      "llama_bench": {
+        "model_type": "gemma4 E4B Q4_K - Medium",
+        "model_size_gb": 5.48,
+        "model_n_params": 7518069290,
+        "build_commit": "4413a19",
+        "cpu_info": "AMD Ryzen 5 5600G with Radeon Graphics",
+        "pp512_tps": 76.52,
+        "pp512_stddev": 0.12,
+        "tg128_tps": 9.07,
+        "tg128_stddev": 0.01
+      },
+      "prompts": {
+        "short": {
+          "ttft_ms_avg": 462.93,
+          "first_response_ms_avg": 462.93,
+          "eval_tps_avg": 8.57,
+          "prompt_tps_avg": 34.85,
+          "total_sec_avg": 6.33,
+          "eval_count_avg": 51
+        },
+        "medium": {
+          "ttft_ms_avg": 619.68,
+          "first_response_ms_avg": 619.68,
+          "eval_tps_avg": 8.71,
+          "prompt_tps_avg": 46.03,
+          "total_sec_avg": 44.58,
+          "eval_count_avg": 384
+        },
+        "long": {
+          "ttft_ms_avg": 936.23,
+          "first_response_ms_avg": 936.23,
+          "eval_tps_avg": 8.75,
+          "prompt_tps_avg": 59.04,
+          "total_sec_avg": 88.57,
+          "eval_count_avg": 768
+        }
+      }
+    },
+    "gemma4:e4b (draft-mtp)": {
+      "params": "7.5B (E4B)",
+      "quant": "Q4_K_M + MTP",
+      "size_gb": 5.49,
+      "llama_bench": null,
+      "prompts": {
+        "short": {
+          "ttft_ms_avg": 467.27,
+          "first_response_ms_avg": 467.27,
+          "eval_tps_avg": 15.86,
+          "prompt_tps_avg": 34.42,
+          "total_sec_avg": 3.68,
+          "eval_count_avg": 52
+        },
+        "medium": {
+          "ttft_ms_avg": 613.45,
+          "first_response_ms_avg": 613.45,
+          "eval_tps_avg": 13.36,
+          "prompt_tps_avg": 46.42,
+          "total_sec_avg": 29.31,
+          "eval_count_avg": 384
+        },
+        "long": {
+          "ttft_ms_avg": 961.62,
+          "first_response_ms_avg": 961.62,
+          "eval_tps_avg": 15.94,
+          "prompt_tps_avg": 57.41,
+          "total_sec_avg": 49.12,
+          "eval_count_avg": 768
+        }
+      }
+    },
+    "gemma4:e4b (draft-mtp + thinking)": {
+      "params": "7.5B (E4B)",
+      "quant": "Q4_K_M + MTP",
+      "size_gb": 5.49,
+      "llama_bench": null,
+      "prompts": {
+        "short": {
+          "ttft_ms_avg": 740.01,
+          "first_response_ms_avg": 16795.15,
+          "eval_tps_avg": 17.23,
+          "prompt_tps_avg": 38.72,
+          "total_sec_avg": 21.25,
+          "eval_count_avg": 356
+        },
+        "medium": {
+          "ttft_ms_avg": 890.6,
+          "first_response_ms_avg": 11649.52,
+          "eval_tps_avg": 14.69,
+          "prompt_tps_avg": 47.67,
+          "total_sec_avg": 45.84,
+          "eval_count_avg": 663
+        },
+        "long": {
+          "ttft_ms_avg": 1229.07,
+          "first_response_ms_avg": 15219.33,
+          "eval_tps_avg": 15.52,
+          "prompt_tps_avg": 57.52,
+          "total_sec_avg": 100.0,
+          "eval_count_avg": 1536
+        }
+      }
+    }
+  }
+}
